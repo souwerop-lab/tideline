@@ -1,0 +1,50 @@
+# Tideline 2027
+
+> Two days of talks and workshops on design, engineering and product in Port Alder, 14–15 September 2027. Passes from $190. Demo project: the event is fictional.
+
+## About
+
+Fictional two-day conference on design, engineering and product, built as a portfolio demo.
+
+## Services and prices
+
+- Day pass: One day, your choice of Tuesday or Wednesday. All talks on your day, Lunch and coffee, Reception on Tuesday or drinks on Wednesday, Workshop seats on request, subject to space. — 290 USD
+- Full pass: Both days. All talks, both days, Lunch and coffee, both days, Harbour reception and closing drinks, Priority workshop booking from 1 July. — 490 USD
+- Student pass: Both days, for full-time students. Same as Full pass, Student ID checked at the door, Limited to 120 passes. — 190 USD
+- Team pack: Five Full passes at 14% off. Five Full passes, each with its own name, One invoice, A reserved table at the reception. — 2,100 USD
+
+## Contact
+
+- Email: hello@tideline.example
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/tideline/): Tideline 2027: a design and engineering conference in Port Alder
+- [FAQ | Tideline 2027](https://souwerop-lab.github.io/tideline/faq.html)
+- [Partners | Tideline 2027](https://souwerop-lab.github.io/tideline/partners.html)
+- [Privacy policy | Tideline 2027](https://souwerop-lab.github.io/tideline/privacy.html)
+- [Programme | Tideline 2027](https://souwerop-lab.github.io/tideline/programme.html)
+- [Speakers | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers.html)
+- [Amara Osei, Head of Design Systems | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/amara-osei.html)
+- [Dario Costa, Creative Technologist | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/dario-costa.html)
+- [Grace Adeyemi, Chief Product Officer | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/grace-adeyemi.html)
+- [Jonas Eklund, Design Researcher | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/jonas-eklund.html)
+- [Lena Fischer, Editor and writer | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/lena-fischer.html)
+- [Mateo Rossi, Motion Designer | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/mateo-rossi.html)
+- [Nadia Haddad, Accessibility Lead | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/nadia-haddad.html)
+- [Priya Venkataraman, Staff Engineer, Performance | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/priya-venkataraman.html)
+- [Rafael Mendez, Type designer | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/rafael-mendez.html)
+- [Sana Qureshi, Founder | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/sana-qureshi.html)
+- [Tomas Brandt, Principal Engineer | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/tomas-brandt.html)
+- [Yuki Hayashi, Product Lead | Tideline 2027](https://souwerop-lab.github.io/tideline/speakers/yuki-hayashi.html)
+- [Ticket terms | Tideline 2027](https://souwerop-lab.github.io/tideline/terms.html)
+- [Tickets | Tideline 2027](https://souwerop-lab.github.io/tideline/tickets.html)
+- [Venue and getting there | Tideline 2027](https://souwerop-lab.github.io/tideline/venue.html)
+
+## FAQ
+
+- What does a ticket include? Talks on your days, lunch, coffee, and the reception on Tuesday or the closing drinks on Wednesday. Workshops are free but seats are limited, so book them in the programme.
+- What is the refund policy? Full refund until 14 June 2027, 50% until 14 August 2027, none after that. A transfer is always possible.
+- Will talks be recorded? Quay Hall and Studio talks are recorded and shared with all ticket holders within two weeks. Workshops and audience questions are not recorded.
+- How do workshop seats work? Each workshop has 40 seats. Full pass holders can reserve from 1 July 2027, other ticket holders from 15 July 2027. Add a workshop to your plan to see conflicts with talks.
+- Is Harbour Hall accessible? Yes. All three rooms are step-free or have lift access, there is a quiet room on the ground floor, and assistance dogs are welcome. Tell us your needs in the order form and we will confirm by email.
